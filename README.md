@@ -38,7 +38,7 @@ I work with data to find insights that support business and financial decisions.
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Princerohilla27&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 
-### ✍️ Random Dev Quote
+### ✍️ Quote Of The Day
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
